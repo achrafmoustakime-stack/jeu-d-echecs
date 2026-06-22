@@ -1,0 +1,16 @@
+<RCC>
+    <qresource prefix="/">
+        <file>image/cavalier_blanc.svg</file>
+        <file>image/cavalier_noir.svg</file>
+        <file>image/dame_blanc.svg</file>
+        <file>image/dame_noir.svg</file>
+        <file>image/fou_blanc.svg</file>
+        <file>image/fou_noir.svg</file>
+        <file>image/pion_blanc.svg</file>
+        <file>image/pion_noir.svg</file>
+        <file>image/roi_blanc.svg</file>
+        <file>image/roi_noir.svg</file>
+        <file>image/tour_blanc.svg</file>
+        <file>image/tour_noir.svg</file>
+    </qresource>
+</RCC>

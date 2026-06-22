@@ -1,0 +1,36 @@
+{
+	"BUILD_DIR" : "C:/projet_c++/graphique_chess/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/graphique_chess_autogen",
+	"CMAKE_BINARY_DIR" : "C:/projet_c++/graphique_chess/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug",
+	"CMAKE_CURRENT_BINARY_DIR" : "C:/projet_c++/graphique_chess/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug",
+	"CMAKE_CURRENT_SOURCE_DIR" : "C:/projet_c++/graphique_chess",
+	"CMAKE_SOURCE_DIR" : "C:/projet_c++/graphique_chess",
+	"CROSS_CONFIG" : false,
+	"GENERATOR" : "MinGW Makefiles",
+	"INCLUDE_DIR" : "C:/projet_c++/graphique_chess/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/graphique_chess_autogen/include",
+	"INPUTS" : 
+	[
+		"C:/projet_c++/graphique_chess/image/roi_noir.svg",
+		"C:/projet_c++/graphique_chess/image/fou_noir.svg",
+		"C:/projet_c++/graphique_chess/image/dame_blanc.svg",
+		"C:/projet_c++/graphique_chess/image/pion_blanc.svg",
+		"C:/projet_c++/graphique_chess/image/fou_blanc.svg",
+		"C:/projet_c++/graphique_chess/image/roi_blanc.svg",
+		"C:/projet_c++/graphique_chess/image/cavalier_blanc.svg",
+		"C:/projet_c++/graphique_chess/image/cavalier_noir.svg",
+		"C:/projet_c++/graphique_chess/image/dame_noir.svg",
+		"C:/projet_c++/graphique_chess/image/pion_noir.svg",
+		"C:/projet_c++/graphique_chess/image/tour_blanc.svg",
+		"C:/projet_c++/graphique_chess/image/tour_noir.svg"
+	],
+	"LOCK_FILE" : "C:/projet_c++/graphique_chess/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/CMakeFiles/graphique_chess_autogen.dir/AutoRcc_ressources_EWIEGA46WW_Lock.lock",
+	"MULTI_CONFIG" : false,
+	"OPTIONS" : [ "--no-zstd", "-name", "ressources" ],
+	"OUTPUT_CHECKSUM" : "EWIEGA46WW",
+	"OUTPUT_NAME" : "qrc_ressources.cpp",
+	"RCC_EXECUTABLE" : "C:/Qt/6.11.1/mingw_64/bin/rcc.exe",
+	"RCC_LIST_OPTIONS" : [ "--list" ],
+	"SETTINGS_FILE" : "C:/projet_c++/graphique_chess/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/CMakeFiles/graphique_chess_autogen.dir/AutoRcc_ressources_EWIEGA46WW_Used.txt",
+	"SOURCE" : "C:/projet_c++/graphique_chess/ressources.qrc",
+	"USE_BETTER_GRAPH" : true,
+	"VERBOSITY" : 0
+}
